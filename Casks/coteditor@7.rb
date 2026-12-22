@@ -4,11 +4,11 @@ cask "coteditor@7" do
 
   url "https://github.com/coteditor/CotEditor/releases/download/#{version}/CotEditor_#{version}.dmg"
   name "CotEditor"
-  desc "Lightweight plain-text editor for macOS"
+  desc "Lightweight plain-text editor"
   homepage "https://coteditor.com/"
 
   auto_updates false
-  depends_on macos: :sequoia
+  depends_on macos: ">= :sequoia"
 
   app "CotEditor.app"
 end
